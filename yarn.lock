@@ -3442,15 +3442,6 @@
     qs "6.11.1"
     sift "16.0.1"
 
-"@strapi/plugin-cloud@5.30.0":
-  version "5.30.0"
-  resolved "https://registry.yarnpkg.com/@strapi/plugin-cloud/-/plugin-cloud-5.30.0.tgz#83e10be5bb4d767a36288437a024cae465bb21ac"
-  integrity sha512-/aBJ6I/lPXFIFR6+gU3+FmNyBRfKpsz0tAek1+SVZQzencYBiWYMHuenFHoZiU3YVuslOUPBXqsF8CMqSAM/HA==
-  dependencies:
-    "@strapi/design-system" "2.0.0-rc.30"
-    "@strapi/icons" "2.0.0-rc.30"
-    react-intl "6.6.2"
-
 "@strapi/plugin-content-manager@4.26.0":
   version "4.26.0"
   resolved "https://registry.yarnpkg.com/@strapi/plugin-content-manager/-/plugin-content-manager-4.26.0.tgz#df5264350c7547612149562cde26d1b674ccf07d"
