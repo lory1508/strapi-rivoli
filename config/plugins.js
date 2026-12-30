@@ -1,4 +1,7 @@
 module.exports = ({ env }) => ({
+  "strapi-cloud": {
+    enabled: false,
+  },
   // ...
   slugify: {
     enabled: true,
